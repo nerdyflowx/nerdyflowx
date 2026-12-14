@@ -1,7 +1,7 @@
 ![ᥫ᭡](https://komarev.com/ghpvc/?username=nerdyflowx&label=%E1%A5%AB%E1%AD%A1&color=FFF2A6&style=flat)
 
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=I%27am+Lancelot+King+Arthur%27s+closest+and+most+trusted+knight&color=C23F3F&size=18&pause=5000&speed=80&duration=12000)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=I%27am+Lancelot%2C+King+Arthur%27s+closest+and+most+trusted+knight&color=C23F3F&size=18&pause=10000&speed=30&duration=20000)](https://git.io/typing-svg)
 
 <img width="500" height="281" alt="Image" src="https://github.com/user-attachments/assets/4b8c1bdc-9773-4e9c-8d18-9a1bce378dc3" />
 
