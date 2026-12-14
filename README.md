@@ -1,4 +1,4 @@
-![ᥫ᭡](https://komarev.com/ghpvc/?username=nerdyflowx&label=%E1%A5%AB%E1%AD%A1&color=FFF2A6&style=flat)
+<div align="center"><img src="https://komarev.com/ghpvc/?username=nerdyflowx&label=ᥫ᭡&color=FFF2A6&style=flat" /></div>
 
 
 [![Typing SVG](https://readme-typing-svg.demolab.com/?lines=I%27am+Lancelot%2C+King+Arthur%27s+closest+and+most+trusted+knight&color=C23F3F&size=200&width=5000&height=350&pause=2500&speed=60&font=Georgia)](https://git.io/typing-svg)
